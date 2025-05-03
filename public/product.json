@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Leica M3 Camera",
+    "description": "A classic Leica M3 rangefinder camera in excellent condition. Perfect for collectors and film photography enthusiasts.",
+    "currentBidPrice": 2850,
+    "timeLeft": "2 Days left",
+    "bidsCount": 12,
+    "image": "https://i.ibb.co.com/b5v0CT44/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "Apple MacBook Pro 16” M2",
+    "description": "High-performance laptop with M2 chip, ideal for developers, creators, and professionals.",
+    "currentBidPrice": 1800,
+    "timeLeft": "5 Days left",
+    "bidsCount": 23,
+    "image": "https://i.ibb.co.com/zTcxTjKM/Bid3-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Samsung Galaxy Watch 6 Classic",
+    "description": "Stylish smartwatch with fitness tracking, heart-rate monitoring, and seamless Galaxy ecosystem integration.",
+    "currentBidPrice": 320,
+    "timeLeft": "1 Day left",
+    "bidsCount": 8,
+    "image": "https://i.ibb.co.com/bjpQjb66/Bid4-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Sony WH-1000XM5 Headphones",
+    "description": "Industry-leading noise canceling wireless headphones with premium sound quality.",
+    "currentBidPrice": 270,
+    "timeLeft": "3 Days left",
+    "bidsCount": 15,
+    "image": "https://sonysmart.com.bd/public/uploads/all/mMTWm0GiQjjoCLKkzEKUuYSO9O3mQrBB3hbkUiAo.webp"
+  },
+  {
+    "id": 5,
+    "title": "DJI Mini 3 Pro Drone",
+    "description": "Lightweight drone with 4K camera, intelligent flight modes, and obstacle avoidance.",
+    "currentBidPrice": 890,
+    "timeLeft": "6 Hours left",
+    "bidsCount": 19,
+    "image": "https://www.startech.com.bd/image/cache/catalog/drones/dji/mini-3-pro/mini-3-pro-09-500x500.webp"
+  },
+  {
+    "id": 6,
+    "title": "Nintendo Switch OLED Edition",
+    "description": "Portable gaming console with vibrant OLED display, enhanced audio, and docked play support.",
+    "currentBidPrice": 410,
+    "timeLeft": "4 Days left",
+    "bidsCount": 11,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRonT8LZODkvVgJv0Kbr-4ZnaSs_qTZmX8UoA&s"
+  }
+]
